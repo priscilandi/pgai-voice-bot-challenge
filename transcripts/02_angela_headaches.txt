@@ -1,0 +1,43 @@
+Pretty Good AI Voice Bot Challenge
+============================================================
+Patient Name : Angela Cyrus
+Age          : 31
+Goal         : schedule an appointment for ongoing headaches
+Scenario     : appointment_scheduling
+Difficulty   : medium
+Generated At : 2026-07-03 21:55:15
+============================================================
+
+Conversation
+------------------------------------------------------------
+
+🏥 Office:
+Hi, thank you for calling. How can I help you today?
+
+🤖 Patient:
+Hi, I’d like to schedule an appointment for ongoing headaches I’ve been having for several months.
+
+🏥 Office:
+Yes, when do you plan to visit us?
+
+🤖 Patient:
+I’m hoping to come in as soon as possible, ideally sometime this week if you have any openings.
+
+🏥 Office:
+We have an opening tomorrow morning if that works for you or next Friday.
+
+🤖 Patient:
+Tomorrow morning would work for me, thank you. What time is the opening?
+
+🏥 Office:
+at 10:30 a.m.
+
+🤖 Patient:
+10:30 a.m. works for me, thank you.
+
+🏥 Office:
+Yeah, of course. See you then.
+
+🤖 Patient:
+Thank you, see you tomorrow at 10:30.
+

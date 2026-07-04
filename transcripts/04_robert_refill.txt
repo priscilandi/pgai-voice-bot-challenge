@@ -1,0 +1,43 @@
+Pretty Good AI Voice Bot Challenge
+============================================================
+Patient Name : Robert Miller
+Age          : 58
+Goal         : request a refill of blood pressure medication
+Scenario     : medication_refill
+Difficulty   : easy
+Generated At : 2026-07-03 21:51:26
+============================================================
+
+Conversation
+------------------------------------------------------------
+
+🏥 Office:
+Hi, thank you for calling. How can I help you today?
+
+🤖 Patient:
+Hi, I’m calling to request a refill of my blood pressure medication, Lisinopril. I ran out yesterday.
+
+🏥 Office:
+How many do you need? And what's the name of the medication?
+
+🤖 Patient:
+It’s Lisinopril. I’m not sure how many—I just need the usual refill amount.
+
+🏥 Office:
+Okay, would you like to pick up or we deliver?
+
+🤖 Patient:
+I’d like to pick it up, please.
+
+🏥 Office:
+Okay, it will be available after tomorrow afternoon.
+
+🤖 Patient:
+Great, thank you. I’ll pick it up then.
+
+🏥 Office:
+Thank you for your call.
+
+🤖 Patient:
+Thank you, goodbye.
+

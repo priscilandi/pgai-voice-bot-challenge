@@ -1,0 +1,52 @@
+Pretty Good AI Voice Bot Challenge
+============================================================
+Patient Name : Emily Johnson
+Age          : 27
+Goal         : ask whether she should schedule an appointment for a cough
+Scenario     : symptom_question
+Difficulty   : easy
+Generated At : 2026-07-03 21:48:12
+============================================================
+
+Conversation
+------------------------------------------------------------
+
+🏥 Office:
+Hi, thank you for calling. How can I help you today?
+
+🤖 Patient:
+Hi, I’ve had a dry cough for about two weeks, but no fever, and I’m wondering if I should schedule an appointment.
+
+🏥 Office:
+How how much it hurts?
+
+🤖 Patient:
+It doesn’t really hurt, maybe just a little irritation in my throat from coughing. I’d say about a 1 or 2 out of 10.
+
+🏥 Office:
+Is it too often?
+
+🤖 Patient:
+It’s pretty frequent throughout the day, especially when I’m talking or lying down, but it’s not constant.
+
+🏥 Office:
+So yes, you should receive some help.
+
+🤖 Patient:
+Okay, thank you. Should I go ahead and schedule an appointment?
+
+🏥 Office:
+Yes, when is it best for you?
+
+🤖 Patient:
+Tomorrow afternoon would work best for me, if you have anything available.
+
+🏥 Office:
+We have mornings available.
+
+🤖 Patient:
+Okay, I can make a morning work. Do you have anything around 10 or 11?
+
+🏥 Office:
+10.
+
