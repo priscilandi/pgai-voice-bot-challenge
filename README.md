@@ -6,12 +6,6 @@ The application places outbound phone calls using Twilio, simulates realistic pa
 
 ---
 
-## Demo
-
-*Add your Loom video link here after recording.*
-
----
-
 ## Features
 
 - 📞 Outbound phone calls with Twilio
