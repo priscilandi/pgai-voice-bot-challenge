@@ -1,6 +1,3 @@
-"""
-Patient model for the Pretty Good AI challenge.
-"""
 
 class Patient:
     def __init__(self, name, age, goal, background, personality, scenario_type="general", difficulty="medium"):

@@ -1,6 +1,4 @@
 """
-LLM service for the Pretty Good AI challenge.
-
 This file contains the code that talks to the AI model.
 Keeping OpenAI-specific logic here makes the rest of the project cleaner.
 """

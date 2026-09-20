@@ -1,7 +1,5 @@
-
-
 """
-Transcript writer for the Pretty Good AI challenge.
+Transcript writer for the AI Patient Voice Simulator.
 
 This file contains helper functions for saving conversation history
 into transcript files. Keeping this logic here makes main.py cleaner.
@@ -32,7 +30,7 @@ def save_transcript(conversation, output_folder="transcripts"):
     with open(transcript_path, "w") as file:
         patient = conversation.patient
 
-        file.write("Pretty Good AI Voice Bot Challenge\n")
+        file.write("AI Patient Voice Simulator\n")
         file.write("=" * 60 + "\n")
         file.write(f"Patient Name : {patient.name}\n")
         file.write(f"Age          : {patient.age}\n")

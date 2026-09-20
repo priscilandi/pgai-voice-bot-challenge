@@ -1,4 +1,4 @@
-"""Patient scenarios for the Pretty Good AI challenge."""
+"""Patient scenarios"""
 
 from patient import Patient
 

@@ -1,6 +1,4 @@
 """
-Twilio caller for the Pretty Good AI challenge.
-
 This file tests whether Python can use Twilio to place an outbound phone call.
 This is the first Twilio milestone before we connect the AI patient logic.
 """

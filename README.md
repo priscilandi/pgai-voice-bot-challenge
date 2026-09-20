@@ -1,6 +1,6 @@
 # AI Patient Voice Simulator
 
-An AI-powered voice patient simulator built for the Pretty Good AI AI Engineering Challenge.
+An AI-powered voice patient simulator for practicing realistic healthcare phone conversations.
 
 The application places outbound phone calls using Twilio, simulates realistic patients with GPT-5.5, listens to the healthcare representative through speech recognition, generates contextual responses, and automatically saves complete conversation transcripts.
 
@@ -49,14 +49,16 @@ flowchart TD
 
 ```text
 src/
-├── conversation.py         # Conversation state and prompt building
-├── llm_service.py          # OpenAI wrapper
-├── main.py                 # Terminal simulator
-├── patient.py              # Patient model
-├── scenarios.py            # Patient scenarios
-├── transcript_writer.py    # Transcript generation
-├── twilio_caller.py        # Starts outbound calls
-└── voice_server.py         # Flask webhook server
+├── config.py                # Application configuration
+├── conversation.py          # Conversation state and prompt building
+├── conversation_manager.py  # Manages active call conversations
+├── llm_service.py           # OpenAI API integration
+├── main.py                  # Terminal simulator
+├── patient.py               # Patient model
+├── scenarios.py             # Patient scenarios
+├── transcript_writer.py     # Transcript generation
+├── twilio_caller.py         # Starts outbound calls
+└── voice_server.py          # Flask/Twilio webhook server
 ```
 
 ---
@@ -91,7 +93,7 @@ src/
 
 ```bash
 git clone <repository-url>
-cd pgai-voice-bot-challenge
+cd ai-patient-voice-simulator
 ```
 
 ### 2. Install dependencies
@@ -137,4 +139,4 @@ python3 src/twilio_caller.py
 
 **Priscilla Landi**
 
-Built as part of the Pretty Good AI Engineering Challenge.
+Designed and developed by Priscilla Landi.
